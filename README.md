@@ -16,30 +16,6 @@
 
 <br><br>
 
-## ✦ RECORDS OF THE JOURNEY
-<sub>Selected work uncovered through the fog</sub>
-
-<br><br>
-
-<table align="center" width="100%">
-<tr>
-<td width="50%" align="center" valign="top">
-
-<a href="https://github.com/Sambhav-Jain/veridex-multimodal-fake-news-detection">
-<img src="assets/projects/veridex.svg" alt="Veridex — Multimodal Fake News Detection" width="100%">
-</a>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<img src="assets/projects/legal-clause.svg" alt="Legal Clause Classification" width="100%">
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-<img src="assets/projects/legal-search.svg" alt="Legal Document Search" width="100%">
 
 </td>
 <td width="50%" align="center" valign="top">
