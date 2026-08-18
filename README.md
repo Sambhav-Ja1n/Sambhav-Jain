@@ -17,33 +17,6 @@
 <br><br>
 
 
-</td>
-<td width="50%" align="center" valign="top">
-
-<a href="https://github.com/Sambhav-Jain/AI-Powered-Productivity-engine-for-teachers">
-<img src="assets/projects/productivity.svg" alt="AI Powered Productivity Engine" width="100%">
-</a>
-
-</td>
-</tr>
-<tr>
-<td width="50%" align="center" valign="top">
-
-<a href="https://github.com/Sambhav-Jain/Object-Detection-using-YOLOv11">
-<img src="assets/projects/yolov11.svg" alt="YOLOv11 Object Detection" width="100%">
-</a>
-
-</td>
-<td width="50%" align="center" valign="top">
-
-<img src="assets/projects/research.svg" alt="Research Thread" width="100%">
-
-</td>
-</tr>
-</table>
-
-<br><br>
-
 <img src="assets/chronicle.svg" alt="Contribution Chronicle" width="100%">
 
 <br>
