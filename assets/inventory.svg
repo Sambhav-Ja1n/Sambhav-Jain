@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 235" role="img">
+<defs><linearGradient id="b" x1="0" x2="1"><stop stop-color="#0b0a14"/><stop offset=".5" stop-color="#161229"/><stop offset="1" stop-color="#0a0a12"/></linearGradient><style>.h{font-family:Georgia,serif;fill:#d7bb78}.m{font-family:'Courier New',monospace;fill:#b8abc8}.s{font-family:'Courier New',monospace;fill:#81788e}</style></defs>
+<rect x="4" y="4" width="1092" height="227" rx="9" fill="url(#b)" stroke="#806238" stroke-width="2"/>
+<text x="30" y="34" class="h" font-size="19" letter-spacing="2">✦ INVENTORY</text><text x="1070" y="34" text-anchor="end" class="m" font-size="12">TOOLS &amp; LANGUAGES</text><path d="M24 49h1052" stroke="#4b3b27"/>
+<text x="42" y="78" class="m" font-size="12">LANGUAGES</text>
+<g transform="translate(42 95)">
+<g><rect width="130" height="42" rx="5" fill="#0b0a13" stroke="#403452"/><text x="65" y="27" text-anchor="middle" class="m" font-size="13">PYTHON</text></g>
+<g transform="translate(145)"><rect width="110" height="42" rx="5" fill="#0b0a13" stroke="#403452"/><text x="55" y="27" text-anchor="middle" class="m" font-size="13">C++</text></g>
+<g transform="translate(270)"><rect width="125" height="42" rx="5" fill="#0b0a13" stroke="#403452"/><text x="62" y="27" text-anchor="middle" class="m" font-size="13">JAVASCRIPT</text></g>
+<g transform="translate(410)"><rect width="110" height="42" rx="5" fill="#0b0a13" stroke="#403452"/><text x="55" y="27" text-anchor="middle" class="m" font-size="13">SQL</text></g>
+<g transform="translate(535)"><rect width="110" height="42" rx="5" fill="#0b0a13" stroke="#403452"/><text x="55" y="27" text-anchor="middle" class="m" font-size="13">BASH</text></g>
+</g>
+<text x="42" y="172" class="m" font-size="12">FRAMEWORKS / TOOLS</text>
+<text x="42" y="201" class="s" font-size="13">PyTorch · TensorFlow · Transformers · FastAPI · Git · GitHub · Linux · VS Code · CUDA</text>
+<circle cx="1038" cy="190" r="8" fill="#c9a86a"><animate attributeName="r" values="5;9;5" dur="2.5s" repeatCount="indefinite"/></circle>
+</svg>

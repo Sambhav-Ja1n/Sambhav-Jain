@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 255" role="img">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#080810"/><stop offset=".5" stop-color="#151126"/><stop offset="1" stop-color="#080810"/></linearGradient><style>.h{font-family:Georgia,serif;fill:#d7bb78}.m{font-family:'Courier New',monospace;fill:#aaa0b9}.s{font-family:'Courier New',monospace;fill:#6e6578}</style></defs>
+<rect x="4" y="4" width="1092" height="247" rx="9" fill="url(#bg)" stroke="#806238" stroke-width="2"/>
+<text x="30" y="34" class="h" font-size="19" letter-spacing="2">✦ CONTRIBUTION CHRONICLE</text><text x="1070" y="34" text-anchor="end" class="m" font-size="12">THE PATH THROUGH THE FOG</text><path d="M24 49h1052" stroke="#4b3b27"/>
+<g transform="translate(60 78)">
+<text x="0" y="0" class="s" font-size="10">MON</text><text x="0" y="54" class="s" font-size="10">WED</text><text x="0" y="108" class="s" font-size="10">FRI</text>
+<g transform="translate(45 0)">
+<g fill="#191529">
+<rect x="0" y="0" width="18" height="18"/><rect x="0" y="24" width="18" height="18"/><rect x="0" y="48" width="18" height="18"/><rect x="0" y="72" width="18" height="18"/><rect x="0" y="96" width="18" height="18"/>
+</g>
+<g fill="#342650">
+<rect x="26" y="0" width="18" height="18"/><rect x="52" y="48" width="18" height="18"/><rect x="78" y="72" width="18" height="18"/><rect x="104" y="24" width="18" height="18"/><rect x="130" y="96" width="18" height="18"/>
+</g>
+<g fill="#5a4272">
+<rect x="182" y="24" width="18" height="18"/><rect x="208" y="48" width="18" height="18"/><rect x="234" y="0" width="18" height="18"/><rect x="260" y="96" width="18" height="18"/><rect x="286" y="72" width="18" height="18"/>
+</g>
+<g fill="#8b6d8e"><rect x="338" y="0" width="18" height="18"/><rect x="364" y="24" width="18" height="18"/><rect x="390" y="72" width="18" height="18"/><rect x="416" y="48" width="18" height="18"/></g>
+<g fill="#c9a86a"><rect x="494" y="48" width="18" height="18"/><rect x="520" y="0" width="18" height="18"/><rect x="546" y="96" width="18" height="18"/></g>
+<g fill="#d9c58d"><rect x="624" y="24" width="18" height="18"/><rect x="650" y="72" width="18" height="18"/></g>
+<circle cx="633" cy="33" r="3" fill="#fff"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+</g></g>
+<g transform="translate(950 126)"><circle r="55" fill="none" stroke="#5d4b6c"/><circle r="40" fill="none" stroke="#876d91"/><path d="M0-67L15-15 67 0 15 15 0 67-15 15-67 0-15-15z" fill="none" stroke="#c9a86a" opacity=".7"/><circle r="6" fill="#c9a86a"><animate attributeName="r" values="4;9;4" dur="3s" repeatCount="indefinite"/></circle></g>
+<text x="550" y="214" text-anchor="middle" class="m" font-size="11">Live GitHub activity is rendered below this chronicle.</text>
+</svg>

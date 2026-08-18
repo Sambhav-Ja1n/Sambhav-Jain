@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 520 205" role="img">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#0b0a13"/><stop offset=".5" stop-color="#17132a"/><stop offset="1" stop-color="#0b0a13"/></linearGradient><style>.h{font-family:Georgia,serif;fill:#d7bb78}.m{font-family:'Courier New',monospace;fill:#b8abc8}.s{font-family:'Courier New',monospace;fill:#8f82a2}</style></defs>
+<rect x="4" y="4" width="512" height="197" rx="8" fill="url(#bg)" stroke="#765a35" stroke-width="2"/>
+<text x="24" y="30" class="h" font-size="14" letter-spacing="2">✦ RECORD</text>
+<g transform="translate(62 105)"><circle r="33" fill="#090811" stroke="#84659b" stroke-width="2"><animate attributeName="r" values="30;34;30" dur="4s" repeatCount="indefinite"/></circle><text x="0" y="10" text-anchor="middle" font-size="23" fill="#c9a86a">✦</text></g>
+<text x="112" y="68" class="h" font-size="15">RESEARCH THREAD</text>
+<text x="112" y="92" class="m" font-size="12">Multimodal AI</text>
+<text x="112" y="121" class="s" font-size="10">ViT + BERT late fusion with LLM-assisted claim and evidence verification.</text>
+<text x="112" y="161" class="m" font-size="9">VIT · BERT · LLM · INFORMATION RETRIEVAL</text>
+<path d="M112 174h300" stroke="#4b3b27"/><circle cx="424" cy="174" r="3" fill="#c9a86a"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle>
+</svg>

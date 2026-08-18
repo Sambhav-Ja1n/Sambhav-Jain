@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 245" role="img">
+<defs><linearGradient id="p" x1="0" x2="1"><stop stop-color="#0d0c17"/><stop offset=".5" stop-color="#17132a"/><stop offset="1" stop-color="#0b0b13"/></linearGradient><style>.h{font-family:Georgia,serif;fill:#d7bb78}.m{font-family:'Courier New',monospace;fill:#b8abc8}.s{font-family:'Courier New',monospace;fill:#8f82a2}</style></defs>
+<rect x="4" y="4" width="1092" height="237" rx="9" fill="url(#p)" stroke="#806238" stroke-width="2"/>
+<text x="30" y="34" class="h" font-size="19" letter-spacing="2">✦ ABILITIES</text><text x="1070" y="34" text-anchor="end" class="m" font-size="12">PATHS I WALK</text><path d="M24 49h1052" stroke="#4b3b27"/>
+<g transform="translate(110 112)">
+<g><circle r="35" fill="#090811" stroke="#6e5688"/><path d="M0-22L19-11v22L0 22-19 11v-22zM0-11v22M-19 0h38" fill="none" stroke="#b18bd1"/><animate attributeName="opacity" values=".65;1;.65" dur="3s" repeatCount="indefinite"/><text y="56" text-anchor="middle" class="m" font-size="11">MACHINE LEARNING</text></g>
+<g transform="translate(220)"><circle r="35" fill="#090811" stroke="#6e5688"/><circle r="21" fill="none" stroke="#b18bd1"/><path d="M-25 0h50M0-25v50" stroke="#b18bd1"/><animate attributeName="opacity" values="1;.55;1" dur="4s" repeatCount="indefinite"/><text y="56" text-anchor="middle" class="m" font-size="11">DEEP LEARNING</text></g>
+<g transform="translate(440)"><circle r="35" fill="#090811" stroke="#6e5688"/><path d="M-20-4q20-28 40 0q-20 28-40 0z" fill="none" stroke="#b18bd1"/><circle r="6" fill="#b18bd1"><animate attributeName="r" values="5;9;5" dur="2.5s" repeatCount="indefinite"/></circle><text y="56" text-anchor="middle" class="m" font-size="11">NLP</text></g>
+<g transform="translate(660)"><circle r="35" fill="#090811" stroke="#6e5688"/><path d="M-20 17L0-23 20 17z" fill="none" stroke="#b18bd1"/><circle cy="-1" r="5" fill="#b18bd1"><animate attributeName="opacity" values=".2;1;.2" dur="2s" repeatCount="indefinite"/></circle><text y="56" text-anchor="middle" class="m" font-size="11">COMPUTER VISION</text></g>
+<g transform="translate(880)"><circle r="35" fill="#090811" stroke="#6e5688"/><path d="M0-25c17 12 21 29 0 49C-21 4-17-13 0-25z" fill="none" stroke="#b18bd1"/><path d="M0-14v31" stroke="#b18bd1"/><animate attributeName="opacity" values=".7;1;.7" dur="3.5s" repeatCount="indefinite"/><text y="56" text-anchor="middle" class="m" font-size="11">GENERATIVE AI</text></g>
+</g>
+<text x="550" y="221" text-anchor="middle" class="s" font-size="11">AI / ML · NLP · GenAI · Computer Vision</text>
+</svg>

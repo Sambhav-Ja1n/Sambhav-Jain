@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1100 190" role="img">
+<defs><linearGradient id="bg" x1="0" x2="1"><stop stop-color="#080810"/><stop offset=".5" stop-color="#171327"/><stop offset="1" stop-color="#080810"/></linearGradient><style>.h{font-family:Georgia,serif;fill:#d7bb78}.m{font-family:'Courier New',monospace;fill:#b8abc8}.s{font-family:'Courier New',monospace;fill:#777080}</style></defs>
+<rect x="4" y="4" width="1092" height="182" rx="9" fill="url(#bg)" stroke="#806238" stroke-width="2"/>
+<text x="30" y="34" class="h" font-size="19" letter-spacing="2">✦ CODEX</text><text x="1070" y="34" text-anchor="end" class="m" font-size="12">WAYS TO REACH ME</text><path d="M24 49h1052" stroke="#4b3b27"/>
+<g transform="translate(170 108)"><circle r="35" fill="#0b0a13" stroke="#765a35"/><text y="8" text-anchor="middle" font-family="Georgia,serif" font-size="24" fill="#d7bb78">G</text><text y="58" text-anchor="middle" class="m" font-size="12">GITHUB</text></g>
+<g transform="translate(410 108)"><circle r="35" fill="#0b0a13" stroke="#765a35"/><text y="8" text-anchor="middle" font-family="Georgia,serif" font-size="21" fill="#d7bb78">in</text><text y="58" text-anchor="middle" class="m" font-size="12">LINKEDIN</text></g>
+<g transform="translate(650 108)"><circle r="35" fill="#0b0a13" stroke="#765a35"/><text y="8" text-anchor="middle" font-family="Georgia,serif" font-size="23" fill="#d7bb78">@</text><text y="58" text-anchor="middle" class="m" font-size="12">EMAIL</text></g>
+<g transform="translate(900 108)"><path d="M0-42l13 25 28 5-21 20 4 28-24-13-24 13 4-28-21-20 28-5z" fill="none" stroke="#8b6d8e" stroke-width="2"><animateTransform attributeName="transform" type="rotate" from="-3" to="3" dur="3s" repeatCount="indefinite" additive="sum"/></path><text y="58" text-anchor="middle" class="m" font-size="12">THE FOOL</text></g>
+</svg>
