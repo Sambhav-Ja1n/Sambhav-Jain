@@ -89,8 +89,4 @@
 
 <br>
 
-<div align="center">
-<sub>LOTM-inspired presentation. Real projects, real education, real GitHub activity.</sub>
-</div>
-
 </div>
