@@ -72,19 +72,6 @@
 
 <br>
 
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=Sambhav-Jain&show_icons=true&hide_border=true&bg_color=00000000&title_color=C9A86A&text_color=A9A0B8&icon_color=9B7FC7&rank_icon=github" alt="GitHub stats" width="48%">
-<img src="https://streak-stats.demolab.com?user=Sambhav-Jain&hide_border=true&background=00000000&ring=C9A86A&fire=C9A86A&currStreakLabel=C9A86A&sideLabels=A9A0B8&dates=777080&currStreakNum=FFFFFF&sideNums=FFFFFF" alt="GitHub streak" width="48%">
-
-<br>
-
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Sambhav-Jain&bg_color=00000000&color=A9A0B8&line=C9A86A&point=9B7FC7&area=true&hide_border=true" alt="GitHub contribution graph" width="96%">
-
-</div>
-
-<br><br>
-
 <img src="assets/codex.svg" alt="Codex — contact" width="100%">
 
 <br>
